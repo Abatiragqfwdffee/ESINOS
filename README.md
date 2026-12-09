@@ -113,3 +113,5 @@ make
 Ce projet permet de comprendre le
 fonctionnement des processus, de la mémoire,
 de l'ordonnancement et du système de fichiers.
+## Vidéo de démonstration
+voir video : https://youtu.be/XS6PF99WxH4
