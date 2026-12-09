@@ -1,7 +1,7 @@
 #include <iostream>
 #include <limits>
 #include "memoire.h"
-
+#include "memoire_avancee.h"
 using namespace std;
 
 const int TOTAL = 1024;
@@ -15,6 +15,10 @@ void menuMemoire() {
         cout << "1. Allouer de la memoire\n";
         cout << "2. Liberer de la memoire\n";
         cout << "3. Afficher la memoire\n";
+        cout << "4. Pagination\n";
+        cout << "5. TLB\n";
+        cout << "6. LRU\n";
+        cout << "7. EAT\n";
         cout << "0. Retour\n";
         cout << "Votre choix : ";
 
@@ -62,7 +66,22 @@ void menuMemoire() {
                 cout << "Memoire utilisee : " << utilisee << " Mo\n";
                 cout << "Memoire libre : " << TOTAL - utilisee << " Mo\n";
                 break;
+            case 4:
+                
+                pagination();
+                break;
 
+            case 5:
+                tlb();
+                break;
+
+            case 6:
+               lru();
+               break;
+
+            case 7:
+               eat();
+               break;
             case 0:
                 return;
 
